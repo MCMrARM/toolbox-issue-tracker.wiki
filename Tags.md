@@ -1,0 +1,8 @@
+- `unconfirmed`
+  - This means that the reason for your issue has not yet been identified.
+- `confirmed`
+  - This means that the reason for your issue has been identified.
+- `wip`
+  - This means that the solution for your issue is a work in progress. Please be patient.
+- `more-information-needed`
+  - This means that more information is needed to figure out a solution to the problem.
