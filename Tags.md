@@ -6,3 +6,5 @@
   - This means that the solution for your issue is a work in progress. Please be patient.
 - `more-information-needed`
   - This means that more information is needed to figure out a solution to the problem.
+  - Usually, this means providing a logcat when there isn't one present. Please provide one; this will help @MCMrARM fix your issue faster.
+  - This can also lead to your issue being marked as `confirmed`.
