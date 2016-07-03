@@ -1,7 +1,7 @@
 - `unconfirmed`
-  - This means that the reason for your issue has not yet been identified.
+  - This means that the reason for your issue has not yet been identified, or your issue has been confirmed (can be reproduced.)
 - `confirmed`
-  - This means that the reason for your issue has been identified.
+  - This means that the reason for your issue has been identified, or your issue has not been reproduced yet.
 - `wip`
   - This means that the solution for your issue is a work in progress. Please be patient.
 - `more-information-needed`
